@@ -1,6 +1,6 @@
 # WhatsApp Prayer Fellowship Reminder
 
-A Google Apps Script that automatically sends a weekly WhatsApp reminder to a church group chat every Monday morning, announcing who is leading the coming Wednesday's Prayer Fellowship.
+A Google Apps Script that automatically sends a weekly WhatsApp reminder to a church group chat every Sunday evening, announcing who is leading the coming Wednesday's Prayer Fellowship.
 
 ---
 
@@ -50,8 +50,8 @@ Never hardcode credentials. Instead, store them as Script Properties:
    - **Deployment**: Head
    - **Event source**: Time-driven
    - **Time-based trigger type**: Week timer
-   - **Day of week**: Every Monday
-   - **Time of day**: 8am to 9am
+   - **Day of week**: Every Sunday
+   - **Time of day**: 6pm to 7pm
 3. Save the trigger.
 
 ### 5. Test the script manually
@@ -76,8 +76,6 @@ Never hardcode credentials. Instead, store them as Script Properties:
 ## Project Structure
 
 ```text
-Code.gs           — Main Apps Script logic
-appsscript.json   — Apps Script manifest (timezone, OAuth scopes)
-.gitignore        — Excludes local credential files
-README.md         — This file
+Code.gs     — Main Apps Script logic
+README.md   — This file
 ```
