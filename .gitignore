@@ -1,0 +1,14 @@
+# Local credential files
+.env
+*.env
+credentials.json
+secrets.json
+
+# Editor and OS files
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# clasp local config (may contain auth tokens)
+.clasprc.json
